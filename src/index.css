@@ -8,12 +8,12 @@
 :root {
   --bg-color: #23424a;
   --text-color: #fff;
-  --font-family: sans-serif, Arial;
+  --font-family: "Roboto", sans-serif, Arial;
   --font-size: 1.5em;
 }
 body,
 html {
-  background-color: var(--bg-color);
+  background-color: white;
 }
 
 a {
