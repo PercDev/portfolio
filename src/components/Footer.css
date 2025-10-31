@@ -1,0 +1,9 @@
+.footer__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 2rem 4em;
+  background-color: #1e1e1e;
+  color: #fff;
+}

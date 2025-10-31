@@ -1,0 +1,38 @@
+.about {
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  background-color: #f8f8f8;
+}
+
+.about-content {
+  max-width: 900px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4b4be4;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1e1e1e;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
